@@ -1,5 +1,4 @@
-def main():
-    print("Hello from studydrive-karma-farmer!")
+from studydrive_karma_farmer.cli import main
 
 
 if __name__ == "__main__":

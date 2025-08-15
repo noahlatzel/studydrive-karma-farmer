@@ -11,3 +11,6 @@ wheels/
 
 # PyCharm files
 .idea
+json_data.json
+config.local.json
+*.local.json

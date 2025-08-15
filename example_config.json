@@ -1,0 +1,8 @@
+{
+  "email": "you@example.com",
+  "password": "your_password",
+  "course_id": 182070,
+  "question_text": "Hat noch jemand nächstes Semester die Technologievorlesung belegt?",
+  "liker_email": "optional-other@example.com",
+  "liker_password": "optional-other-password"
+}
